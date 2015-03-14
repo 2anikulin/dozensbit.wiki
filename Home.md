@@ -2,13 +2,24 @@
 ## What is it?
 This is Java implementation of in-process search-cache. It designed for objects search by their attributes. It may combine and intersect sets of objects very fast.
 ## Short example
+User1 : {
+  Name : John,
+  Age : 32,
+  City : Berlin
+}
+
+UserN : {
+  Name : Ann,
+  Gender : female,
+  City : NY
+}
 
 ## Where i can use it?
-In area 
+In area where low latency is very impotent.
 ## Why it fast?
-
+It don't have out-process object serialization / deserialization.
 ## What about schema?
-
+Schema-less.
 ## What about traditional solution H2, PostgreSQL, etc?
 
 ## What about benchmark?

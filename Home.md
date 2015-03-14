@@ -14,6 +14,8 @@ UserN : {
   City : NY
 }
 
+search User where (City = NY OR City = Berlin) AND Gender = femail
+
 ## Where i can use it?
 In area where low latency is very impotent.
 ## Why it fast?

@@ -1,8 +1,17 @@
 # About DozensBit
-## Description
-This is in-process search-cache. It designed for fast search in sets of attributes. 
-Schema-less.
-## What about H2 / PostgreSQL?
+## What is it?
+This is Java implementation of in-process search-cache. It designed for objects search by their attributes. It may combine and intersect sets of objects very fast.
+## Short example
+
+## Where i can use it?
+In area 
+## Why it fast?
+
+## What about schema?
+
+## What about traditional solution H2, PostgreSQL, etc?
+
+## What about benchmark?
 
 # Getting started
 ## Setting Up Maven

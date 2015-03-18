@@ -19,7 +19,7 @@ search User where (City = NY OR City = Berlin) AND Gender = femail
 ## Where i can use it?
 In area where low latency is very impotent.
 ## Why it fast?
-It don't have out-process object serialization / deserialization.
+It use a binary indexes for searching. And it doesn't have out-process object serialization / deserialization.
 ## What about schema?
 Schema-less.
 ## What about traditional solution H2, PostgreSQL, etc?

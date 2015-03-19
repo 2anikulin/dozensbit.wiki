@@ -36,13 +36,8 @@ attributes1.put("city", "dresden");
 
 cache.put("This is user #1", attributes1);
 
-//Or you can use Utils for attributes filling
-MultiValueMap attributes2 = new MultiValueMap();
-attributes2.put("name", "ann");
-attributes2.put("gender", "famale");
-attributes2.put("city", "ny");
-
-cache.put("This is user #2", attributes2);
+//Or you can use Utils and JSON
+cache.put("This is user #2", Utils.toMap("{name:ann,gender:female,city:ny}"));
 
 cache.commit();
 

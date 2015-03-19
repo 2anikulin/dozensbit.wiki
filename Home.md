@@ -61,6 +61,27 @@ Schema-less. You can use various set of attributes for each object
 ## What about traditional solution H2, PostgreSQL, etc?
 
 ## What about benchmark?
+Usually benchmarks are very subjective. There are a lot of factors may influence on results like a number of cached objects, number of objects in result output, complexity of query, multi-threading, hardware, etc. So i tried to chose trade off for all players. 
+
+We will compare: 
+* DozensBit, 
+* H2 in-memory database, 
+* PostgresSQL (on localhost)
+
+Data:
+* 1 000 000 Objects with 10 fields
+* Number of objects in output result 100 000  (1/10)
+* Query: SELECT * FROM DB WHERE ATTR_1='omsk' AND 
+                                ATTR_2='tomsk' AND 
+                                ATTR_3='novosibirsk' AND 
+                                ATTR_4='moscow' AND 
+                                ATTR_5='male' AND 
+                                ATTR_6='ru' AND 
+                                ATTR_7='de' AND 
+                                ATTR_8='en' AND 
+                                ATTR_9='au' AND 
+                                ATTR_10='it' 
+
 
 # Getting started
 ## Setting Up Maven

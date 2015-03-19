@@ -1,7 +1,9 @@
 # About DozensBit
 ## What is it?
 This is Java implementation of in-process search-cache. It designed for perform queries on big set of objects with unstructured attributes. It supports complex queries and may combine and intersect sets of objects very fast.
-## Short example
+## The Problem description
+Imagine - you have set of structures with different number of attributes:
+
 User1 : {
   Name : John,
   Age : 32,
@@ -15,8 +17,10 @@ UserN : {
   HasChildren: true
 }
 
-Search User where (City = NY OR City = Berlin) AND Gender = female
+You need run this query:<br>
+SEARCH User WHERE (City = NY OR City = Berlin) AND Gender = female
 
+DozensBit cache able to handle it!
 ## Where i can use it?
 In area where needed to analyze millions of objects with different structure and low latency is very important.
 ## Why it fast?

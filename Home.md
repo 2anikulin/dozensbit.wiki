@@ -1,6 +1,6 @@
 # About DozensBit
 ## What is it?
-This is Java implementation of in-process search-cache. It designed for objects search by their attributes. It may combine and intersect sets of objects very fast.
+This is Java implementation of in-process search-cache. It designed for perform queries on big set of objects with unstructured attributes. It supports complex queries and may combine and intersect sets of objects very fast.
 ## Short example
 User1 : {
   Name : John,
@@ -11,10 +11,11 @@ User1 : {
 UserN : {
   Name : Ann,
   Gender : female,
-  City : NY
+  City : NY,
+  HasChildren: true
 }
 
-search User where (City = NY OR City = Berlin) AND Gender = femail
+Search User where (City = NY OR City = Berlin) AND Gender = femail
 
 ## Where i can use it?
 In area where needed to analyze millions of objects with different structure and low latency is very important.

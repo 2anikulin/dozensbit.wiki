@@ -71,18 +71,21 @@ We will compare:
 Data:
 * 1 000 000 Objects with 10 fields
 * Number of objects in output result 100 000  (1/10)
-* Query: SELECT * FROM DB WHERE ATTR_1='omsk' AND 
-                                ATTR_2='tomsk' AND 
-                                ATTR_3='novosibirsk' AND 
-                                ATTR_4='moscow' AND 
-                                ATTR_5='male' AND 
-                                ATTR_6='ru' AND 
-                                ATTR_7='de' AND 
-                                ATTR_8='en' AND 
-                                ATTR_9='au' AND 
-                                ATTR_10='it' 
+* Query: 
+```
+  SELECT * FROM DB WHERE ATTR_1='omsk' AND 
+                         ATTR_2='tomsk' AND 
+                         ATTR_3='novosibirsk' AND 
+                         ATTR_4='moscow' AND 
+                         ATTR_5='male' AND 
+                         ATTR_6='ru' AND 
+                         ATTR_7='de' AND 
+                         ATTR_8='en' AND 
+                         ATTR_9='au' AND 
+                         ATTR_10='it' 
 
-
+```
+* Hardware: Laptop Intel® Core™ i7-4700HQ CPU @ 2.40GHz × 8 /RAM 8GB
 # Getting started
 ## Setting Up Maven
 ## Cache usage example

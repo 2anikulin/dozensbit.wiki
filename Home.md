@@ -20,9 +20,9 @@ User1 : {
 ```
 And you need run this query:
 ```
-SEARCH User WHERE (City = NY OR City = Berlin) AND Gender = female**
+SEARCH User WHERE (City = NY OR City = Berlin) AND Gender = female
 ```
-DozensBit cache able to handle it!
+DozensBit cache able to handle it! It fast, small and simple solution.
 
 ## Short example
 ```

@@ -53,11 +53,13 @@ List<String> result = cache.find(query);
 ```
 
 ## Where i can use it?
-In area where needed to analyze millions of objects with different structure and low latency is very important.
+In application where needed to analyze millions of objects with different structure and low latency is very important.
 ## Why it fast?
 It uses a binary indexes for search. And it doesn't have out-process object serialization / deserialization.
 ## What about schema?
 Schema-less. You can use various set of attributes for each object
+## Is it thread-safe?
+Yes. It designed for use in concurrent environment.
 ## What about traditional solution H2, PostgreSQL, etc?
 
 ## What about benchmark?

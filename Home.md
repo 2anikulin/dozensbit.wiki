@@ -17,11 +17,11 @@ UserN : {
 search User where (City = NY OR City = Berlin) AND Gender = femail
 
 ## Where i can use it?
-In area where low latency is very important.
+In area where needed to analyze millions of objects with different structure and low latency is very important.
 ## Why it fast?
-It use a binary indexes for searching. And it doesn't have out-process object serialization / deserialization.
+It uses a binary indexes for search. And it doesn't have out-process object serialization / deserialization.
 ## What about schema?
-Schema-less.
+Schema-less. You can use various set of attributes for each object
 ## What about traditional solution H2, PostgreSQL, etc?
 
 ## What about benchmark?

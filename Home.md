@@ -63,14 +63,14 @@ Schema-less. You can use various set of attributes for each object
 ## What about benchmark?
 Usually benchmarks are very subjective. There are a lot of factors may influence on results like a number of cached objects, number of objects in result output, complexity of query, multi-threading, hardware, etc. So i tried to chose trade off for all players. 
 
-We will compare: 
+We will compare in single-thread mode: 
 * DozensBit, 
 * H2 in-memory database, 
 * PostgresSQL (on localhost)
 
 Data:
 * 1 000 000 Objects with 10 fields
-* Number of objects in output result 100 000  (1/10)
+* Number of objects in output result: 100 000  (1/10), 1000 000 (1/1)
 * Query: 
 ```
   SELECT * FROM DB WHERE ATTR_1='omsk' AND 
@@ -85,7 +85,35 @@ Data:
                          ATTR_10='it' 
 
 ```
-* Hardware: Laptop Intel® Core™ i7-4700HQ CPU @ 2.40GHz × 8 /RAM 8GB
+* Hardware: Laptop Intel Core i7-4700HQ CPU 2.40GHz × 4, RAM 8GB
+
+Results:
+
+Objects in output result: 100 000  (1/10)
+```
+-----------------------------
+| Storage  | Query time (ms) |
+-----------------------------
+| DozensBit|    2            |
+-----------------------------
+| H2       |    61           |
+-----------------------------
+| Posgres  |    720          |
+-----------------------------
+```
+Objects in output result: 1 000 000  (1/1)
+```
+-----------------------------
+| Storage  | Query time (ms) |
+-----------------------------
+| DozensBit|    9            |
+-----------------------------
+| H2       |    210          |
+-----------------------------
+| Posgres  |    2954         |
+-----------------------------
+```
+
 # Getting started
 ## Setting Up Maven
 ## Cache usage example

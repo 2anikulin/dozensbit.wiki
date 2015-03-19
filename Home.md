@@ -15,7 +15,7 @@ UserN : {
   HasChildren: true
 }
 
-Search User where (City = NY OR City = Berlin) AND Gender = femail
+Search User where (City = NY OR City = Berlin) AND Gender = female
 
 ## Where i can use it?
 In area where needed to analyze millions of objects with different structure and low latency is very important.

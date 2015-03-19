@@ -1,24 +1,29 @@
-# About DozensBit
+# About DozensBit [Under construction]
 ## What is it?
 This is Java implementation of in-process search-cache. It designed for perform queries on big set of objects with unstructured attributes. It supports complex queries and may combine and intersect sets of objects very fast.
 ## The Problem definition
-Imagine - you have set of structures with different number of attributes:<br>
-&nbsp;&nbsp;**User0 : {**
-  **Name : John,**
-  **Age : 32,**
-  **City : [Berlin, Dresden],**
-**}**<br>
-&nbsp;&nbsp;**User1 : {**
-  **Name : Ann,**
-  **Gender : female,**
-  **City : NY,**
-  **HasChildren: true**
-**}**
 
-And you need run this query:<br>
-&nbsp;&nbsp;**SEARCH User WHERE (City = NY OR City = Berlin) AND Gender = female**
+Imagine - you have set of structures with different number of attributes:
+```
+User0 : {
+  Name : John,
+  Age : 32,
+  City : [Berlin, Dresden],
+}
 
+User1 : {
+  Name : Ann,
+  Gender : female,
+  City : NY,
+  HasChildren: true
+}
+```
+And you need run this query:
+```
+SEARCH User WHERE (City = NY OR City = Berlin) AND Gender = female**
+```
 DozensBit cache able to handle it!
+
 ## Short example
 ```
 Cache<String> cache = new IndexedCache<String>();
@@ -31,6 +36,7 @@ attributes1.put("city", "dresden");
 
 cache.put("This is user #1", attributes1);
 
+//Or you can use Utils for attributes filling
 MultiValueMap attributes2 = new MultiValueMap();
 attributes2.put("name", "ann");
 attributes2.put("gender", "famale");

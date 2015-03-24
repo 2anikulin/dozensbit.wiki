@@ -117,6 +117,22 @@ Objects in output result: 1 000 000  (1/1)
 ## Setting Up Maven
 ## Cache usage example
 ### Fill data
+```
+Cache<String> cache = new IndexedCache<String>();
+
+MultiValueMap attributes1 = new MultiValueMap();
+attributes1.put("name", "john");
+attributes1.put("age", "32");
+attributes1.put("city", "berlin");
+attributes1.put("city", "dresden");
+
+cache.put("This is user #1", attributes1);
+
+//Or you can use Utils and JSON
+cache.put("This is user #2", Utils.toMap("{name:ann,gender:female,city:ny}"));
+
+cache.commit(); //Only after commit this new/modified data will be available
+```
 ### Modify data
 ### Query data
 

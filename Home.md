@@ -116,3 +116,7 @@ Objects in output result: 1 000 000  (1/1)
 # Getting started
 ## Setting Up Maven
 ## Cache usage example
+### Fill data
+### Modify data
+### Query data
+

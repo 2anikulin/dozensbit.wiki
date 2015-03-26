@@ -131,7 +131,8 @@ cache.put("This is user #1", attributes1);
 //Or you can use Utils and JSON
 cache.put("This is user #2", Utils.toMap("{name:ann,gender:female,city:ny}"));
 
-cache.commit(); //Only after commit this new/modified data will be available
+//Only after commit this new/modified data will be available
+cache.commit(); 
 ```
 ### Modify data
 ```
@@ -144,8 +145,8 @@ cache.remove("This is user #3");
 //remove all objects with their attributes
 cache.deleteAll();
 
-//Don't forget commit changes. Only after commit it will be available in search cache 
+//Don't forget commit changes. 
+//Only after commit it will be available in search cache 
 cache.commit();
 ```
 ### Query data
-

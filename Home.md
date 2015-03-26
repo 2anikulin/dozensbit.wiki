@@ -1,4 +1,4 @@
-# About DozensBit [Under construction]
+# About DozensBit
 ## What is it?
 This is Java implementation of in-process search-cache. It designed for perform queries on big set of objects with unstructured attributes. It supports complex queries and may combine and intersect sets of objects very fast.
 ## The Problem definition
@@ -187,11 +187,11 @@ If attribute DOES'N exists **softEqual** also return **true**<br>
 And only If attribute exists and not equal to given value **softEqual** return **false** 
 
 Example:<br>
-1) { name : Elen, city : NY, gender : female}
-2) { name : Ann, city : NY}
-3) { name : Cris, city : NY, gender : male}
+1) { name : Elen, city : NY, gender : female}<br>
+2) { name : Ann, city : NY}<br>
+3) { name : Vlad, city : NY, gender : male}<br>
 
-softEqual("gender", "female") return 1,2 objects
+The result of softEqual("gender", "female") return 1,2
 
 ```
 SELECT * WHERE city="omsk" AND (

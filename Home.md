@@ -179,9 +179,17 @@ QueryBuilder.Query query = cache.createQuery()
 
 List<String> result = cache.find(query);
 ```
-**Soft equal**
+**Soft equal**<br>
+If attribute exists and equal to given value **softEqual** return **true** 
+If attribute DOES'N exists **softEqual** also return **true**
+And only If attribute exists and not equal to given value **softEqual** return **false** 
 
 ```
+SELECT * WHERE city="omsk" AND (
+                 IF (gender EXISTS) AND (gender = "female") -> return true
+                 ELSE IF (gender EXISTS) AND AND (gender != "female") -> return false
+                 ELSE return true)
+
 QueryBuilder.Query query = cache.createQuery()
                 .start("city", "omsk")
                 .softEqual("gender", "female")

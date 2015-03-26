@@ -115,6 +115,11 @@ Objects in output result: 1 000 000  (1/1)
 ```
 # Getting started
 ## Setting Up Maven
+```
+git clone git@github.com:2anikulin/dozensbit.git
+mvn clean install
+```
+
 ## Cache usage example
 ### Fill data
 ```

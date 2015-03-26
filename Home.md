@@ -144,8 +144,8 @@ After it, add dependency to your pom.xml
       <groupId>org.json</groupId>
       <artifactId>json</artifactId>
       <version>20141113</version>
-</dependency>```
-
+</dependency>
+```
 That's it!
 
 ## Cache usage example

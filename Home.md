@@ -182,9 +182,10 @@ List<String> result = cache.find(query);
 **Soft equal**<br>
 The operands "AND", "OR" applied to objects which have searched attribute. If object hasn't searched attribute this operands don't applied and object won't be in result output. There is use-case when you need find all objects "with" and "without" searched attribute, however if attribute exist it must be equal to specified value.
 
+Rules:
 If attribute exists and equal to given value **softEqual** return **true**<br> 
 If attribute DOES'N exists **softEqual** also return **true**<br> 
-And only If attribute exists and not equal to given value **softEqual** return **false** 
+And only If attribute exists and NOT equal to given value **softEqual** return **false** 
 
 Example:<br>
 1) { name : Elen, city : NY, gender : female}<br>

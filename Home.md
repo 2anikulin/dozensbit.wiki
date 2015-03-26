@@ -150,3 +150,32 @@ cache.deleteAll();
 cache.commit();
 ```
 ### Query data
+Simple query 
+SELECT * WHERE city = "berlin" OR city = "amsterdam"
+```
+QueryBuilder.Query query = cache.createQuery()
+                .start("city", "berlin")
+                .or("city", "amsterdam")
+                .get();
+
+List<String> result = cache.find(query);
+```
+Complex query 
+SELECT * WHERE (city = "berlin" OR city = "amsterdam") AND (lang = "ru" OR lang = "en")
+```
+QueryBuilder.Query query = cache.createQuery()
+               .start(
+                        cache.createQuery()
+                                .start("city", "berlin")
+                                .or("city", "moscow")
+                                .get()
+                ).and(
+                        cache.createQuery()
+                                .start("lang", "ru")
+                                .or("lang", "en")
+                                .get()
+                )
+                .get();
+
+List<String> result = cache.find(query);
+```

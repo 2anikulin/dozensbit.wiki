@@ -134,5 +134,18 @@ cache.put("This is user #2", Utils.toMap("{name:ann,gender:female,city:ny}"));
 cache.commit(); //Only after commit this new/modified data will be available
 ```
 ### Modify data
+```
+//put always set new data
+cache.put("This is user #3", Utils.toMap("{name:ann,gender:female,city:ny}"));
+
+//remove object with attributes
+cache.remove("This is user #3");
+
+//remove all objects with their attributes
+cache.deleteAll();
+
+//Don't forget commit changes. Only after commit it will be available in search cache 
+cache.commit();
+```
 ### Query data
 

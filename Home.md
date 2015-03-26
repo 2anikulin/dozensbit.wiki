@@ -150,7 +150,7 @@ cache.deleteAll();
 cache.commit();
 ```
 ### Query data
-Simple query 
+**Simple query**<br> 
 SELECT * WHERE city = "berlin" OR city = "amsterdam"
 ```
 QueryBuilder.Query query = cache.createQuery()
@@ -160,7 +160,7 @@ QueryBuilder.Query query = cache.createQuery()
 
 List<String> result = cache.find(query);
 ```
-Complex query 
+**Complex query**<br> 
 SELECT * WHERE (city = "berlin" OR city = "amsterdam") AND (lang = "ru" OR lang = "en")
 ```
 QueryBuilder.Query query = cache.createQuery()

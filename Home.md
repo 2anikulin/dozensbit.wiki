@@ -179,3 +179,13 @@ QueryBuilder.Query query = cache.createQuery()
 
 List<String> result = cache.find(query);
 ```
+**Soft equal**
+
+```
+QueryBuilder.Query query = cache.createQuery()
+                .start("city", "omsk")
+                .softEqual("gender", "female")
+                .get();
+
+List<String> result = cache.find(query);
+```

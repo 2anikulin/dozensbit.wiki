@@ -180,9 +180,18 @@ QueryBuilder.Query query = cache.createQuery()
 List<String> result = cache.find(query);
 ```
 **Soft equal**<br>
-If attribute exists and equal to given value **softEqual** return **true** 
-If attribute DOES'N exists **softEqual** also return **true**
+The operands "AND", "OR" applied to objects which have searched attribute. If object hasn't searched attribute this operands don't applied and object won't be in result output. There is use-case when you need find all objects "with" and "without" searched attribute, however if attribute exist it must be equal to specified value.
+
+If attribute exists and equal to given value **softEqual** return **true**<br> 
+If attribute DOES'N exists **softEqual** also return **true**<br> 
 And only If attribute exists and not equal to given value **softEqual** return **false** 
+
+Example:<br>
+1) { name : Elen, city : NY, gender : female}
+2) { name : Ann, city : NY}
+3) { name : Cris, city : NY, gender : male}
+
+softEqual("gender", "female") return 1,2 objects
 
 ```
 SELECT * WHERE city="omsk" AND (

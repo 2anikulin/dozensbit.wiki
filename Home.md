@@ -115,10 +115,38 @@ Objects in output result: 1 000 000  (1/1)
 ```
 # Getting started
 ## Setting Up Maven
+There are two ways to include Dozensbit in your project.<br>
+You can clone project from GitHub. Build and install to local maven repository
 ```
 git clone git@github.com:2anikulin/dozensbit.git
 mvn clean install
 ```
+Or you can download jar file and install to local maven repository
+```
+wget https://dl.dropboxusercontent.com/u/40772133/dozensbit-1.0/dozensbit-cache.1.0.jar
+mvn install:install-file -Dfile=dozensbit-cache.1.0.jar -DgroupId=net.dozensbit.cache -DartifactId=cache -Dversion=1.0 -Dpackaging=jar -DgeneratePom=true
+```
+
+After it, add dependency to your pom.xml
+
+```
+<dependency>
+    <groupId>net.dozensbit.cache</groupId>
+    <artifactId>cache</artifactId>
+    <version>1.0</version>
+</dependency>
+<dependency>
+     <groupId>commons-collections</groupId>
+     <artifactId>commons-collections</artifactId>
+     <version>3.2.1</version>
+</dependency>
+<dependency>
+      <groupId>org.json</groupId>
+      <artifactId>json</artifactId>
+      <version>20141113</version>
+</dependency>```
+
+That's it!
 
 ## Cache usage example
 ### Fill data

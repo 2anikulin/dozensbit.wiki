@@ -197,7 +197,7 @@ The result of softEqual("gender", "female") return 1,2
 ```
 SELECT * WHERE city="omsk" AND (
                  IF (gender EXISTS) AND (gender = "female") -> return true
-                 ELSE IF (gender EXISTS) AND AND (gender != "female") -> return false
+                 ELSE IF (gender EXISTS) AND (gender != "female") -> return false
                  ELSE return true)
 
 QueryBuilder.Query query = cache.createQuery()

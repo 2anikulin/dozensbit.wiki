@@ -59,7 +59,7 @@ It uses a binary indexes for search. And it doesn't have out-process object seri
 ## What about schema?
 Schema-less. You can use various set of attributes for each object
 ## Is it thread-safe?
-Yes. It designed for use in concurrent environment.
+Yes. It designed for using in concurrent environment.
 ## What about benchmark?
 Usually benchmarks are very subjective. There are a lot of factors may influence on results like a number of cached objects, number of objects in result output, complexity of query, multi-threading, hardware, etc. So i tried to chose trade off for all players. 
 

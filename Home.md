@@ -1,6 +1,6 @@
 # About DozensBit
 ## What is it?
-This is Java implementation of in-process search-cache. It designed to perform queries on big set of objects with unstructured attributes. It supports complex queries and may combine and intersect sets of objects very fast.
+This is Java implementation of in-process search-engine. It designed to perform queries on big set of objects with various attributes. It supports complex queries and may combine and intersect sets of objects very fast.
 ## The Problem definition
 
 Imagine - you have set of structures with different number of attributes:
@@ -53,7 +53,7 @@ List<String> result = cache.find(query);
 ```
 
 ## Where i can use it?
-In application where needed to analyze millions of objects with different structure and low latency is very important.
+In application where you need to analyze millions of objects with different structure. And low latency is very important.
 ## Why it fast?
 It uses a binary indexes for search. And it doesn't have out-process object serialization / deserialization.
 ## What about schema?
